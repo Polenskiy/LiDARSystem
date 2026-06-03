@@ -1,5 +1,5 @@
 #include <Wire.h>
-#include <VL53L0X.h> 
+#include <VL53L1X.h> 
 #include <Servo.h>
 
 #define H_MIN    0
@@ -13,7 +13,7 @@
 
 #define MAX_DIST 2400
 
-VL53L0X sensor;
+VL53L1X sensor;
 Servo servoH;
 Servo servoV;
 
