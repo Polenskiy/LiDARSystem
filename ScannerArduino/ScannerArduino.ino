@@ -82,7 +82,7 @@ void doScan()
       servoH.write(h); // Поворот горизонтального сервопривода
       delay(SETTLE);
 
-      uint16_t d = sensor.read(); // VL53L1X: возвращает расстояние в мм
+      uint16_t d = sensor.readRangeSingleMillimeters(); // VL53L1X: возвращает расстояние в мм
 
       if (!sensor.timeoutOccurred() && d > 0 && d < MAX_DIST)
       {
